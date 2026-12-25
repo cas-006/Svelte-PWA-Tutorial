@@ -4,6 +4,9 @@
 - Sass
 - manifest.json (to make it installable)
 - Service Worker (for offline support)
+- Vercel
+
+I assume that you already know how web app manifests and service workers work, but that you want to learn how to use these inside a Svelte project.
 
 **1. Create a new repository in Github for your project**
 
